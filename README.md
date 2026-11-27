@@ -31,15 +31,15 @@ Open to roles in AI Engineering and Python Development.
   <img src="https://img.shields.io/badge/license-Apache--2.0-4E8A55?style=flat" alt="Apache-2.0"/>
 </p>
 
-**[lazyhunt](https://github.com/SPujol98/lazyhunt)** — Self-Hosted AI Job-Search Assistant · *my personal project*
+**[lazyhunt](https://github.com/SPujol98/lazyhunt)** — Self-Hosted AI Job-Search Assistant · *open source, designed and maintained end to end*
 
 I built it to automate my own job search and released it as open source. A browser extension watches the job portals you choose from your own logged-in tab, a local bot scores every new offer against a profile of verified facts, and Telegram delivers the verdict, a tailored CV and a cover letter. It never invents experience.
 
 - **LLM judge with deterministic gates** — every offer gets a 0-100 score and a verdict citing the candidate's own claims; location, language, eligibility and hard requirements are checked by code, not left to the model
 - **Grounded generation** — CVs and cover letters (also as PDF) are assembled only from a curated claims database, and every letter passes a deterministic quality gate before it is shown
 - **Built for any profile** — user-defined role families, per-family filters and thresholds, and an English or Spanish interface, all from plain configuration files
-- **Provider-agnostic and local-first** — runs on your own Claude Code CLI, an Anthropic API key or any OpenAI-compatible endpoint; offers live in SQLite and the extension talks to the bot over a loopback-only, secret-protected bridge
-- **Production hygiene** — 3,400+ tests, `mypy --strict`, CI with CodeQL and gitleaks, schema migrations verified against realistic data, and a curated public export that scans for personal data before anything is published
+- **Provider-agnostic and local-first** — runs on your own Claude Code or Codex CLI, an Anthropic API key or any OpenAI-compatible endpoint; offers live in SQLite and the extension talks to the bot over a loopback-only, secret-protected bridge
+- **Production hygiene** — 4,300+ tests, `mypy --strict`, CI with CodeQL and gitleaks, schema migrations verified against realistic data, and a curated public export that scans for personal data before anything is published
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLMs-4B0082?style=flat)
