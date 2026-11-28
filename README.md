@@ -102,7 +102,7 @@ A constrained decoding pipeline that forces a 0.6B LLM to generate 100% valid JS
 
 ---
 
-**[Pac-Man 42](https://github.com/SPujol98/pac-man)** — Arcade Game Engine & Ghost AI
+**[Pac-Man 42](https://github.com/SPujol98/pac-man)** — Arcade Game Engine & Ghost AI · *team project, 42 Barcelona*
 
 The 1980 arcade classic rebuilt in Python/Pygame: procedurally generated mazes, four ghosts with distinct hunting personalities, persistent highscores, and a neon/CRT restyle. The whole simulation runs as plain Python with zero rendering dependencies, kept honest by a strict MVC split.
 
@@ -138,7 +138,7 @@ A programmer's take on the Dining Philosophers problem in C. Deadlock-free by de
 
 ---
 
-**[A-Maze-ing](https://github.com/SPujol98/a-maze-ing)** — Maze Generator & Solver
+**[A-Maze-ing](https://github.com/SPujol98/a-maze-ing)** — Maze Generator & Solver · *team project, 42 Barcelona*
 
 Generates configurable mazes via recursive backtracking, solves them with BFS, and renders everything in an interactive terminal UI with live color themes. Core logic packaged as a reusable Python library — stdlib only, zero runtime dependencies.
 
