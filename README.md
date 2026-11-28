@@ -21,7 +21,7 @@ Open to roles in AI Engineering and Python Development.
 
 <p align="center">
   <a href="https://github.com/SPujol98/lazyhunt">
-    <img src="https://raw.githubusercontent.com/SPujol98/lazyhunt/main/assets/readme/hero.svg" alt="lazyhunt: the job hunt that does the scrolling" width="100%"/>
+    <img src="https://raw.githubusercontent.com/SPujol98/lazyhunt/main/assets/readme/hero.svg" alt="LazyHunt: the job hunt that does the scrolling" width="100%"/>
   </a>
 </p>
 
@@ -31,7 +31,7 @@ Open to roles in AI Engineering and Python Development.
   <img src="https://img.shields.io/badge/license-Apache--2.0-4E8A55?style=flat" alt="Apache-2.0"/>
 </p>
 
-**[lazyhunt](https://github.com/SPujol98/lazyhunt)** — Self-Hosted AI Job-Search Assistant · *open source, designed and maintained end to end*
+**[LazyHunt](https://github.com/SPujol98/lazyhunt)** — Self-Hosted AI Job-Search Assistant · *open source, designed and maintained end to end*
 
 I built it to automate my own job search and released it as open source. A browser extension watches the job portals you choose from your own logged-in tab, a local bot scores every new offer against a profile of verified facts, and Telegram delivers the verdict, a tailored CV and a cover letter. It never invents experience.
 
