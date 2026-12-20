@@ -123,7 +123,7 @@ The 1980 arcade classic rebuilt in Python/Pygame: procedurally generated mazes, 
 
 A small multiplayer text adventure (MUD style) in C++20: an authoritative TCP server speaking a line-based protocol (RFC 42TAP), a terminal client and a graphical client. Players explore rooms, pick up items, fight, complete quests and chat in real time.
 
-- **Graphical client (my part)** — Dear ImGui / GLFW client with a background network reader thread and a message queue, so the UI never blocks on the socket
+- **Graphical client (my part)** — Dear ImGui / GLFW client that polls the socket without blocking on every frame, matches each `OK`/`ERR` reply to its command through a FIFO (protocol replies carry no IDs), and turns server events into coalesced `LOOK`/`INVENTORY`/`STATUS` refreshes
 - **Build and integration testing (my part)** — CMake/Makefile build with clang-format linting, plus multiplayer integration testing
 - **Server design** — one reader and one writer thread per client, bounded outbound queues so a slow client never stalls broadcasts, a single mutex for atomic game actions, and graceful shutdown on SIGINT/SIGTERM
 
