@@ -60,6 +60,7 @@ An autonomous agent that reasons, writes Python, runs it inside a secure sandbox
 - **Secure sandbox (my part)** — every block of LLM-generated code is validated by AST before it runs, then executed behind filesystem, builtins, network and timeout guards, configured from a JSON policy
 - **MCP tooling (my part)** — Model Context Protocol servers for MBPP and SWE-bench that expose the agent's tools, plus the client side that injects them into the sandbox as plain Python functions
 - **Interactive REPL** — the same sandbox and tools available from the command line, to try agent code by hand
+- **Results** — passes all three official evaluations (MBPP 5/5, SWE-bench 3/3, sandbox 14/14), with a benchmark report comparing 8 models across 3 providers plus 4 ablations
 - Built with two teammates; the orchestrator and benchmark agents are shared work
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -115,6 +116,21 @@ The 1980 arcade classic rebuilt in Python/Pygame: procedurally generated mazes, 
 ![Pygame](https://img.shields.io/badge/Pygame-00B140?style=flat&logo=python&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
 ![mypy-strict](https://img.shields.io/badge/mypy-strict-2B5B84?style=flat)
+
+---
+
+**[The Answer Protocol](https://github.com/SPujol98/The-Answer-Protocol)** — Multiplayer Text-Adventure Server · *team project, 42 Barcelona*
+
+A small multiplayer text adventure (MUD style) in C++20: an authoritative TCP server speaking a line-based protocol (RFC 42TAP), a terminal client and a graphical client. Players explore rooms, pick up items, fight, complete quests and chat in real time.
+
+- **Graphical client (my part)** — Dear ImGui / GLFW client with a background network reader thread and a message queue, so the UI never blocks on the socket
+- **Build and integration testing (my part)** — CMake/Makefile build with clang-format linting, plus multiplayer integration testing
+- **Server design** — one reader and one writer thread per client, bounded outbound queues so a slow client never stalls broadcasts, a single mutex for atomic game actions, and graceful shutdown on SIGINT/SIGTERM
+
+![C++](https://img.shields.io/badge/C++20-00599C?style=flat&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
+![ImGui](https://img.shields.io/badge/Dear_ImGui-2B5B84?style=flat)
+![TCP](https://img.shields.io/badge/TCP_Sockets-000000?style=flat)
 
 ---
 
