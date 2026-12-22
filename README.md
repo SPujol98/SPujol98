@@ -165,7 +165,7 @@ Generates configurable mazes via recursive backtracking, solves them with BFS, a
 
 **[Inception](https://github.com/SPujol98/inception)** — Docker Web Infrastructure
 
-NGINX, WordPress and MariaDB built from scratch with Docker Compose inside an Alpine VM: custom Dockerfiles, TLS-only entrypoint, Docker secrets, and an idempotent WP-CLI bootstrap. Only port 443 leaves the network.
+NGINX, WordPress and MariaDB built from scratch with Docker Compose inside an Alpine VM: custom Dockerfiles, a TLS-only entrypoint, credentials kept out of the repo in a git-ignored `.env`, and an idempotent WP-CLI bootstrap. Only port 443 leaves the network.
 
 ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white)
